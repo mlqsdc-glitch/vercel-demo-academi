@@ -19,7 +19,7 @@ export default async function Bienvenido() {
   return (
     <main className="contenedor">
       <div className="tarjeta bienvenida">
-        <h1>HOLA, bienvenido</h1>
+        <h1>Esta es una prueba de uso para tareas  de música</h1>
         <p>Usuario: <strong>{usuario.usuario}</strong></p>
         <p>Rol: <strong>{usuario.rol}</strong></p>
 
